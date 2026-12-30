@@ -6,9 +6,15 @@ I've spent two and a half years at MBDA working across the whole development lif
 
 ## Projects
 
-- **[HMS Monarch](https://github.com/BartholomewHobson-Eng/hms-monarch)**: my MEng thesis. Concept design of a 113.4 m modular frigate with a flight-deck interface for swappable mission modules, validated with FEA.
+### [Sketch-To-Part](https://github.com/BartholomewHobson-Eng/Sketch-To-Part) · *in development*
 
--**[Sketch-To-Part]
+A system combining electro-mechanical integration, that inputs rough part sketches, processes them using an LLM into DWG and STL files before outputting 3D prints.
+
+Raspberry Pi camera → image processing (OpenCV) → LLM interpretation → validation → CAD generation (CadQuery) → 3D printer. Current focus: image processing within the Processing system.
+
+### [HMS Monarch](https://github.com/BartholomewHobson-Eng/hms-monarch)
+
+My MEng thesis. Concept design of a 113.4 m modular frigate with a flight-deck interface for swappable mission modules, validated with FEA.
 
 ## Tools
 
