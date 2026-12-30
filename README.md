@@ -22,4 +22,4 @@ Python · MATLAB · Arduino (C++) · Raspberry Pi · Fusion 360 · AutoCAD · FE
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/bartholomewhobson-meng-miet-62b2501ba)
+[LinkedIn](https://www.linkedin.com/in/bartholomew-hobson-eng)
